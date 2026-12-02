@@ -1,5 +1,6 @@
 import { defineConfig } from 'allure';
 
+
 export default defineConfig({
   qualityGate: {
     rules: [
