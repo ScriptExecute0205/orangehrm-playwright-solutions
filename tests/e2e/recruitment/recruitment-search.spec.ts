@@ -11,7 +11,6 @@ test('REC-01 - Verify Recruitment candidate search', async ({ page }) => {
 
   await candidateName.fill('Peter');
   await page.getByRole('button', { name: 'Search' }).click();
-
   await expect(page.locator('.oxd-table-body'))
     .toContainText('Peter');
 });
